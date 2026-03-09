@@ -1,0 +1,9 @@
+{
+  "extends": "fastify-tsconfig",
+  "compilerOptions": {
+    "outDir": "dist",
+    "sourceMap": true,
+    "lib": ["ESNext", "dom", "dom.iterable"]
+  },
+  "include": ["src/**/*.ts"]
+}
